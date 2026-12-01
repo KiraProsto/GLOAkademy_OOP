@@ -21,15 +21,24 @@ DomElement.prototype.create = function () {
   }
 
   element.style.cssText = `
-    width: ${this.width};
     height: ${this.height};
+    width: ${this.width};
     background: ${this.bg};
     font-size: ${this.fontSize};
   `;
 
-  element.textContent = 'Любой текст';
+  element.textContent = 'Любой текст.';
   document.body.append(element);
 };
 
-const block = new DomElement('.block', '100px', '300px', 'lightblue', '24px');
+const block = new DomElement('.block', '100px', '300px', 'lightblue', '20px');
 block.create();
+
+const paragraph = new DomElement(
+  '#best',
+  '80px',
+  '300px',
+  'lightgreen',
+  '18px',
+);
+paragraph.create();
